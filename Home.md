@@ -4,4 +4,4 @@ At some point, maybe it will also include faqs or user facing documentation of o
 
 - [[Requirements]]
 - [[Design]]
-- [[Technical Specifications]]
+- [[Technical Specification]]
