@@ -4,6 +4,11 @@
 - mongo
 - mysql
 
+## Backends
+- can we just use the db as the backend? probably
+- express
+- flask
+
 ## Frontends
 ### Web
 - angular
